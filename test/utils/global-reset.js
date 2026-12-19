@@ -18,7 +18,6 @@ export default function globalReset () {
   window.pathfora.clearAll();
 
   // reset storage
-  document.cookie = '';
   window.pathfora.utils.saveCookie('seerid', 123);
   sessionStorage.clear();
   localStorage.clear();
