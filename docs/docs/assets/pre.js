@@ -19,13 +19,12 @@ $(document).ready(function() {
 
             case 'html':
               lang = "html";
-              data = data.replace(/</g, '&lt;');
-              data = data.replace(/>/g, '&gt;');
               break;
           }
 
-          pre.html('<code class="' + lang + ' hljs">' + data + '</code>');
-          hljs.highlightBlock(pre.find('code').get(0));
+          var code = $('<code>').addClass(lang + ' hljs').text(data);
+          pre.empty().append(code);
+          hljs.highlightBlock(code.get(0));
         }
       });
    });
