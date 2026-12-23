@@ -80,7 +80,7 @@ describe('utils', function () {
   describe('updateLegacyCookies', function () {
     var setCookie = function (cname, cvalue, ttl) {
       var expires = 'expires=' + (ttl || 0);
-      document.cookie = cname + '=' + cvalue + ';' + expires + ';path=/';
+      document.cookie = cname + '=' + cvalue + ';' + expires + ';path=/;secure';
     };
 
     var getCookie = function (cname) {

@@ -1546,8 +1546,7 @@ function formBuilderEventsFn() {
           textarea: '',
           email: 'Enter you email',
           placeholder: '',
-          className: 'space separated classes',
-          password: 'Enter your password'
+          className: 'space separated classes'
         },
         preview: 'Preview',
         radioGroup: 'Radio Group',

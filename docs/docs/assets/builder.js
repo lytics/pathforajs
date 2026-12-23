@@ -78,7 +78,7 @@ jQuery(function($) {
     e.preventDefault();
     var pre = $('pre.form-builder-output');
     pre.removeClass('hidden');
-    pre.find('code').html('formElements: ' + formBuilder.formData.replace(/\t/g, '  '));
+    pre.find('code').text('formElements: ' + formBuilder.formData.replace(/\t/g, '  '));
     hljs.highlightBlock(pre.find('code').get(0));
   });
 
